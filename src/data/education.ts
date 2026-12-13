@@ -31,7 +31,7 @@ export const portfolio = {
     },
 
     {
-      period: 'Currently Studying · 1st Year, 2nd Semester',
+      period: 'Currently Studying · 2nd Year, 1st Semester',
       degree: 'BSc CSIT',
       institution: 'Himalaya College of Engineering',
       location: 'Chyasal-9, Lalitpur, Bagmati, Nepal',
@@ -39,7 +39,7 @@ export const portfolio = {
         'Currently pursuing a BSc CSIT degree and building a strong foundation in programming, software development, databases, mathematics, and modern web technologies.',
       logo: hcoeLogo,
       url: 'https://hcoe.edu.np/',
-      result: 'BSc CSIT · 1st Year, 2nd Semester',
+      result: 'BSc CSIT · 2nd Year, 1st Semester',
     },
   ],
 }

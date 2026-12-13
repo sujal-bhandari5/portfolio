@@ -2,8 +2,7 @@ import { useEffect, useState } from 'react'
 import { portfolio } from '../data/portfolio'
 import { ThemeToggle } from './ThemeToggle'
 
-const links = ['Home', 'About', 'Skills', 'Projects', 'Experience', 'Education', 'Contact']
-
+const links = ['Home', 'About', 'Skills', 'Projects', 'Experience', 'Education', 'Certificates', 'Contact']
 export function Navbar() {
   const [open, setOpen] = useState(false)
   const [active, setActive] = useState('Home')
